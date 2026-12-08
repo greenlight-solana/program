@@ -50,3 +50,7 @@ The two are the same when the program on mainnet is this code.
 ## Licence
 
 Business Source License 1.1: see [`LICENSE`](LICENSE). You may read, build, change and check this code as you like. Running a copy or modification of it in production needs the licensor's permission. Each version becomes available under the GNU Affero General Public License v3.0 four years after it is first published.
+
+## Disclaimer
+
+This program is provided "as is", without warranty of any kind, and you use it, directly or through the website or the agent skill, at your own risk. To the extent permitted by law, the licensors are not liable for any loss or damage arising from its use: from trades an agent places, from a bug in this program, in Phoenix or in Solana, or from limits that did not act as you expected. A policy's limits block orders. They do not close positions or cap losses. Nothing here is financial advice.
